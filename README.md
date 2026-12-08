@@ -79,7 +79,7 @@ Example prediction shown in the project output:
 
 The detailed project documentation is available below:
 
-[Plant Disease Project Report](Plant%20disease%20project.pdf)
+[Plant Disease Project Report](Plant%20leaf%20detection%20using%20AI.pdf)
 
 ## Author
 
