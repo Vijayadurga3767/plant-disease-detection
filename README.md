@@ -1,45 +1,90 @@
-AI-Powered Deep Learning Plant Leaf Disease Prediction with CNN
+# AI-Powered Deep Learning Plant Leaf Disease Prediction Using CNN
 
-Project Overview
+## Project Overview
 
-This project focuses on detecting plant leaf diseases using Deep Learning and Convolutional Neural Networks (CNN).
+This project focuses on detecting plant leaf diseases using Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning techniques.
 
-The system analyses uploaded leaf images and predicts the corresponding disease category.
+The system analyzes an uploaded image of a plant leaf and predicts the possible disease using a Convolutional Neural Network (CNN).
 
-Project Objective
+The main aim of this project is to help identify plant leaf diseases at an early stage and support better crop health management.
 
-To identify plant diseases from leaf images using Deep Learning techniques and support early disease detection.
+## Objectives
 
-Technologies Used
+- Detect plant leaf diseases from leaf images.
+- Use deep learning techniques for image classification.
+- Preprocess images before prediction.
+- Display the predicted disease with a confidence score.
+- Support early identification of plant diseases.
+
+## Technologies Used
 
 - Python
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
 - Deep Learning
-- Convolutional Neural Networks (CNN)
-- VGG16
-- ResNet50
+- Convolutional Neural Network (CNN)
+- TensorFlow / Keras
 - Flask
-- PlantVillage Dataset
+- HTML and CSS
 
-Dataset
+## Dataset
 
-The project uses the PlantVillage dataset, which contains more than 50,000 annotated plant leaf images, as described in the project report.
+The project report describes the use of the PlantVillage dataset, which contains more than 50,000 annotated plant leaf images.
 
-Image Processing
+The dataset is used for training and evaluating the disease classification model.
 
-- Image resizing
-- Image normalization
-- RGB conversion
-- Data augmentation
+## Methodology
 
-Model Evaluation
+1. Collect plant leaf images from the dataset.
+2. Preprocess images by resizing and normalization.
+3. Apply image augmentation techniques.
+4. Use a CNN-based deep learning approach for disease classification.
+5. Evaluate the model using performance metrics.
+6. Display the prediction result through a web interface.
 
-The project report discusses:
+## Model and Evaluation
+
+The project report discusses CNN-based approaches and models such as VGG16 and ResNet50.
+
+The evaluation methods include:
 
 - Accuracy
 - Precision
 - Recall
 - Confusion Matrix
 
-Project Documentation
+## Project Workflow
 
-The complete B.Tech project report is available in this repository as "Plant disease project.pdf".
+1. Upload a plant leaf image.
+2. The image is processed by the system.
+3. The trained model analyzes the image.
+4. The system predicts the possible disease.
+5. The result is displayed with a confidence score.
+
+## Project Output
+
+### 1. Image Upload Interface
+
+![Image Upload](IMG-20251028-WA0007.jpg)
+
+### 2. Disease Prediction Result
+
+![Disease Prediction](IMG-20251028-WA0008.jpg)
+
+Example prediction shown in the project output:
+- Predicted Disease: Strawberry Leaf Scorch
+- Confidence Score: 99.50%
+
+## Project Documentation
+
+The detailed project documentation is available below:
+
+[Plant Disease Project Report](Plant%20disease%20project.pdf)
+
+## Author
+
+**Vijaya Durga**
+
+Branch: Electronics and Communication Engineering (ECE)
+
+Project Type: B.Tech Academic Project
